@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html data-theme="dark">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="https://static.paraflowcontent.com/public/css/font-awesome/font-awesome.672.css">
+    <link rel="stylesheet" href="https://static.paraflowcontent.com/public/css/tailwind/v4-preflight-1.css">
+    <script src="https://static.paraflowcontent.com/public/js/iconify/iconify-icon-3.0.0.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scrollbar-width: none;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        input::-webkit-calendar-picker-indicator {
+            visibility: hidden;
+        }
+
+        select {
+            appearance: none;
+        }
+    </style>
+    <script>
+        window.addEventListener('load', () => {
+            window.parent.postMessage({
+                type: 'setHeight',
+                id: 'element-frame-8:1',
+                height: document.body.scrollHeight
+            }, '*')
+
+            const observer = new MutationObserver(() => {
+                window.parent.postMessage({
+                    type: 'setHeight',
+                    id: 'element-frame-8:1',
+                    height: document.body.scrollHeight
+                }, '*')
+            })
+
+            observer.observe(document.body, {
+                childList: true,
+                subtree: true,
+                characterData: true,
+                attributes: true
+            })
+        })
+
+        window.addEventListener('resize', () => {
+            window.parent.postMessage({
+                type: 'setHeight',
+                id: 'element-frame-8:1',
+                height: document.body.scrollHeight
+            }, '*')
+        })
+    </script>
+    <style id="moxt-styled">
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Open+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Roboto+Mono:wght@100;200;300;400;500;600;700&family=PT+Serif:wght@400;700&family=Arimo:wght@400;500;600;700&family=Raleway:wght@100;200;300;400;500;600;700;800;900&family=Nunito:wght@200;300;400;500;600;700;800;900&family=Rubik:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&family=Ubuntu:wght@300;400;500;700&family=Merriweather:wght@300;400;500;600;700;800;900&family=Roboto+Slab:wght@100;200;300;400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Inconsolata:wght@200;300;400;500;600;700;800;900&family=Dancing+Script:wght@400;500;600;700&family=Kanit:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+        .pf-d6926309-glassmorphism-primary {
+            background-clip: initial;
+            background-origin: initial;
+            background-attachment: initial;
+            background-color: rgba(255, 255, 255, 0.03);
+            background-image: initial;
+            background-position: initial;
+            background-repeat: initial;
+            background-size: initial;
+            backdrop-filter: blur(24px);
+        }
+
+        .pf-d6926309-glassmorphism-secondary {
+            background-clip: initial;
+            background-origin: initial;
+            background-attachment: initial;
+            background-color: rgba(255, 255, 255, 0.02);
+            background-image: initial;
+            background-position: initial;
+            background-repeat: initial;
+            background-size: initial;
+            backdrop-filter: blur(16px);
+        }
+
+        .pf-d6926309-glassmorphism-accent {
+            background-clip: initial;
+            background-origin: initial;
+            background-attachment: initial;
+            background-color: rgba(0, 217, 255, 0.08);
+            background-image: initial;
+            background-position: initial;
+            background-repeat: initial;
+            background-size: initial;
+            backdrop-filter: blur(20px);
+        }
+
+        .pf-d6926309-glassmorphism-metallic {
+            background-clip: initial;
+            background-origin: initial;
+            background-attachment: initial;
+            background-color: rgba(192, 192, 192, 0.05);
+            background-image: initial;
+            background-position: initial;
+            background-repeat: initial;
+            background-size: initial;
+            backdrop-filter: blur(18px);
+        }
+
+        @media (max-width: 1024px) {
+            .responsive-grid {
+                display: flex !important;
+                flex-direction: column !important;
+                height: auto !important;
+                min-height: auto !important;
+            }
+
+            .responsive-cols-2 {
+                grid-template-columns: 1fr !important;
+            }
+
+            .responsive-cols-3 {
+                grid-template-columns: 1fr !important;
+            }
+
+            .responsive-cols-4 {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+
+            .hero-title {
+                font-size: 4.5rem !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .responsive-cols-4 {
+                grid-template-columns: 1fr !important;
+            }
+
+            .hero-title {
+                font-size: 3rem !important;
+            }
+
+            .hero-subtitle {
+                font-size: 1.5rem !important;
+            }
+
+            .nav-flex {
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 1.5rem !important;
+            }
+
+            .nav-flex>div {
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+            }
+
+            .hide-on-mobile {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body id="8:1" title="threadx_homepage.html" class="font-[-apple-system,BlinkMacSystemFont,'Segoe UI','SF Pro Display']"
+    style="background-color: rgba(5, 5, 5, 1); width: 100%; overflow-x: hidden; min-height: 900px; line-height: 1.4;">
+
+    <header id="8:2"
+        style="background-color: rgba(5, 5, 5, 1); position: fixed; top: 0; width: 100%; z-index: 50; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-style: solid; border-bottom-width: 1px;">
+        <nav id="8:3" class="nav-flex"
+            style="display: flex; justify-content: space-between; align-items: center; width: 100%; padding-top: 1.25rem; padding-right: 2rem; padding-bottom: 1.25rem; padding-left: 2rem;">
+
+            <div id="8:4" style="display: flex; align-items: center; row-gap: 3rem; column-gap: 3rem;">
+                <div id="8:5" style="display: flex; align-items: center; row-gap: 0.75rem; column-gap: 0.75rem;">
+                    <div id="8:6"
+                        style="display: flex; justify-content: center; align-items: center; width: 2.5rem; height: 2.5rem;">
+                        <iconify-icon id="8:7"
+                            style="line-height: 1.2; color: rgba(0, 217, 255, 1); font-size: 1.875rem;"
+                            icon="lucide:hexagon"></iconify-icon>
+                    </div>
+                    <div id="8:8" style="display: flex; flex-direction: column;">
+                        <span id="8:9"
+                            style="line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">THREADX</span>
+                        <span id="8:10"
+                            style="font-family: Arial; line-height: 1.42857; color: rgba(192, 192, 192, 1); font-size: 0.875rem; font-weight: 400;">خيط
+                            اكس</span>
+                    </div>
+                </div>
+
+                <div id="8:11" class="hide-on-mobile"
+                    style="display: flex; align-items: center; row-gap: 2rem; column-gap: 2rem;">
+                    <div id="8:12" style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem;">
+                        <span id="8:13" class="hover:text-[#00D9FF]"
+                            style="color: color-mix( in oklab , #fff 70% , transparent ); font-weight: 600;">Collections</span>
+                        <span id="8:14"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">مجموعات</span>
+                    </div>
+                    <div id="8:15" style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem;">
+                        <span id="8:16" class="hover:text-[#00D9FF]"
+                            style="color: color-mix( in oklab , #fff 70% , transparent ); font-weight: 600;">AI
+                            Studio</span>
+                        <span id="8:17"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">استوديو
+                            الذكاء</span>
+                    </div>
+                    <div id="8:18" style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem;">
+                        <span id="8:19" class="hover:text-[#00D9FF]"
+                            style="color: color-mix( in oklab , #fff 70% , transparent ); font-weight: 600;">About</span>
+                        <span id="8:20"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">حول</span>
+                    </div>
+                    <div id="8:21" style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem;">
+                        <span id="8:22" class="hover:text-[#00D9FF]"
+                            style="color: color-mix( in oklab , #fff 70% , transparent ); font-weight: 600;">Contact</span>
+                        <span id="8:23"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">اتصال</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="8:24" style="display: flex; align-items: center; row-gap: 1.5rem; column-gap: 1.5rem;">
+
+                <div id="8:25" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                    style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; padding-top: 0.5rem; padding-right: 1rem; padding-bottom: 0.5rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                    <span id="8:26"
+                        style="line-height: 1.42857; color: color-mix( in oklab , #fff 90% , transparent ); font-size: 0.875rem; font-weight: 600;">EN</span>
+                    <span id="8:27" style="color: color-mix( in oklab , #fff 50% , transparent );">|</span>
+                    <span id="8:28"
+                        style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">ع</span>
+                </div>
+
+                <div id="8:29" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                    style="display: flex; position: relative; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                    <iconify-icon id="8:30"
+                        style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;"
+                        icon="lucide:shopping-bag"></iconify-icon>
+                    <div id="8:31"
+                        style="background-color: rgba(0, 217, 255, 1); display: flex; position: absolute; top: -0.25rem; right: -0.25rem; justify-content: center; align-items: center; width: 1.25rem; height: 1.25rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 12px rgba(0, 217, 255, 0.4); border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                        <span id="8:32"
+                            style="line-height: 1.33333; color: rgba(5, 5, 5, 1); font-size: 0.75rem; font-weight: 700;">3</span>
+                    </div>
+                </div>
+
+                <div id="8:33" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                    style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                    <iconify-icon id="8:34"
+                        style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;"
+                        icon="lucide:user"></iconify-icon>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="8:35" style="width: 100%; padding-top: 5rem;">
+
+        <section id="8:36"
+            style="overflow-x: hidden; overflow-y: hidden; display: flex; position: relative; justify-content: center; align-items: center; width: 100%; min-height: 100%;">
+
+            <div id="8:37"
+                style="background-image: url(https://static.paraflowcontent.com/public/resource/image/62c25962-f15f-45b4-8309-c88b972e5b90.jpeg); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                <div id="8:38"
+                    style="background-color: color-mix( in oklab , #050505 40% , transparent ); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                </div>
+            </div>
+
+            <div id="8:39"
+                style="background-color: color-mix( in oklab , #00D9FF 20% , transparent ); filter: blur(120px); position: absolute; top: 5rem; left: 5rem; width: 20rem; height: 20rem; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+            </div>
+            <div id="8:40"
+                style="background-color: color-mix( in oklab , #0099FF 15% , transparent ); filter: blur(100px); position: absolute; right: 5rem; bottom: 5rem; width: 15rem; height: 15rem; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+            </div>
+
+            <div id="8:41"
+                style="text-align: center; position: relative; max-width: 72rem; padding-right: 2rem; padding-left: 2rem; z-index: 10;">
+
+                <h1 id="8:42" class="hero-title"
+                    style="font-family: Arial; letter-spacing: -0.05em; margin-bottom: 1rem; line-height: 1; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 6rem; font-weight: 700;">
+                    الموضة المستقبلية</h1>
+
+                <h2 id="8:43" class="hero-subtitle"
+                    style="letter-spacing: -0.025em; margin-bottom: 2rem; line-height: 1.2; color: rgba(192, 192, 192, 1); font-size: 1.875rem; font-weight: 700;">
+                    AI-Powered Luxury Streetwear</h2>
+
+                <p id="8:44"
+                    style="max-width: 48rem; margin-right: auto; margin-bottom: 3rem; margin-left: auto; line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;">
+                    Experience the future of fashion where artificial intelligence meets premium streetwear
+                    craftsmanship. Create unique, exclusive designs that reflect your personal style.</p>
+
+                <div id="8:45"
+                    style="display: flex; justify-content: center; align-items: center; row-gap: 1.5rem; column-gap: 1.5rem;">
+
+                    <button id="8:46"
+                        class="hover:bg-[#00FFFF] hover:shadow-[0_0_40px_rgba(0,217,255,0.5)] pf-d6926309-glassmorphism-accent"
+                        style="background-color: rgba(0, 217, 255, 1); display: flex; align-items: center; row-gap: 0.75rem; column-gap: 0.75rem; padding-top: 1rem; padding-right: 2rem; padding-bottom: 1rem; padding-left: 2rem; color: rgba(5, 5, 5, 1); border-top-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 700;">
+                        <iconify-icon id="8:47" style="line-height: 1.4; font-size: 1.25rem;"
+                            icon="lucide:sparkles"></iconify-icon>
+                        <div id="8:48" style="display: flex; flex-direction: column; align-items: flex-start;">
+                            <span id="8:49"
+                                style="font-family: Arial; white-space: nowrap; line-height: 1.55556; font-size: 1.125rem;">ابدأ
+                                التصميم</span>
+                            <span id="8:50"
+                                style="white-space: nowrap; opacity: 70%; line-height: 1.42857; font-size: 0.875rem;">Start
+                                Designing</span>
+                        </div>
+                    </button>
+
+                    <button id="8:51"
+                        class="hover:border-[#00D9FF]/50 hover:shadow-[0_0_30px_rgba(0,217,255,0.3)] pf-d6926309-glassmorphism-primary"
+                        style="display: flex; align-items: center; row-gap: 0.75rem; column-gap: 0.75rem; padding-top: 1rem; padding-right: 2rem; padding-bottom: 1rem; padding-left: 2rem; color: rgba(0, 217, 255, 1); border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 600;">
+                        <iconify-icon id="8:52" style="line-height: 1.4; font-size: 1.25rem;"
+                            icon="lucide:eye"></iconify-icon>
+                        <div id="8:53" style="display: flex; flex-direction: column; align-items: flex-start;">
+                            <span id="8:54"
+                                style="white-space: nowrap; line-height: 1.55556; font-size: 1.125rem;">Explore
+                                Collection</span>
+                            <span id="8:55"
+                                style="font-family: Arial; white-space: nowrap; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">استكشف
+                                المجموعة</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div id="8:56"
+                    style="display: flex; position: absolute; bottom: 2.5rem; left: 50%; translate: -50% 0; flex-direction: column; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem;">
+                    <span id="8:57"
+                        style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">Scroll
+                        to explore</span>
+                    <div id="8:58"
+                        style="display: flex; justify-content: center; align-items: flex-start; width: 1.5rem; height: 2.5rem; padding-top: 0.5rem; border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                        <div id="8:59"
+                            style="background-color: rgba(0, 217, 255, 1); width: 0.25rem; height: 0.75rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 8px rgba(0, 217, 255, 0.5); border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="8:60"
+            style="width: 100%; padding-top: 5rem; padding-right: 2rem; padding-bottom: 5rem; padding-left: 2rem;">
+            <div id="8:61" style="max-width: 80rem; margin-right: auto; margin-left: auto;">
+                <div id="8:62" style="text-align: center; margin-bottom: 3rem;">
+                    <h2 id="8:63"
+                        style="letter-spacing: -0.025em; margin-bottom: 1rem; line-height: 1; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 3rem; font-weight: 700;">
+                        Featured Collections</h2>
+                    <p id="8:64"
+                        style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;">
+                        Discover our latest AI-generated luxury streetwear collections</p>
+                </div>
+                <div id="8:65" class="responsive-grid"
+                    style="display: grid; grid-template-rows: repeat(6, minmax(0, 1fr)); grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 1.5rem; column-gap: 1.5rem; min-height: 800px;">
+
+                    <div id="8:66"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_50px_rgba(0,217,255,0.35)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 8; grid-column-end: span 8; grid-row-start: span 4; grid-row-end: span 4; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 40px rgba(0, 217, 255, 0.25); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:67" style="position: relative; height: 100%;">
+                            <img id="8:68"
+                                style="filter: brightness(75%) contrast(90%); width: 100%; height: 100%; object-fit: cover;"
+                                alt="Futuristic oversized hoodie with glowing electric blue cyber patterns, 3D rendered, rotating display, premium streetwear aesthetic"
+                                src="https://static.paraflowcontent.com/public/resource/image/fcd7ed47-917e-4773-a944-3becaffd85f1.jpeg">
+                            <div id="8:69"
+                                style="background-image: linear-gradient( to top in oklab , color-mix( in oklab , #050505 80% , transparent ) 0% , transparent 50% , transparent 100% ); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                            </div>
+                            <div id="8:70"
+                                style="position: absolute; right: 0; bottom: 0; left: 0; padding-top: 2rem; padding-right: 2rem; padding-bottom: 2rem; padding-left: 2rem;">
+                                <div id="8:71"
+                                    style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; margin-bottom: 0.75rem;">
+                                    <div id="8:72"
+                                        style="display: flex; justify-content: center; align-items: center; width: 1.5rem; height: 1.5rem;">
+                                        <iconify-icon id="8:73"
+                                            style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                            icon="lucide:zap"></iconify-icon>
+                                    </div>
+                                    <span id="8:74" style="color: rgba(0, 217, 255, 1); font-weight: 600;">New
+                                        Collection</span>
+                                </div>
+                                <h3 id="8:75"
+                                    style="margin-bottom: 0.5rem; line-height: 1.2; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.875rem; font-weight: 700;">
+                                    Cyber Dreams</h3>
+                                <p id="8:76"
+                                    style="margin-bottom: 1rem; line-height: 1.55556; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.125rem;">
+                                    Experience the future with AI-generated glitch art patterns</p>
+                                <button id="8:77"
+                                    class="hover:border-[#00D9FF]/50 hover:shadow-[0_0_24px_rgba(0,217,255,0.3)] group-hover:opacity-100"
+                                    style="opacity: 0%; display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; padding-top: 0.75rem; padding-right: 1.5rem; padding-bottom: 0.75rem; padding-left: 1.5rem; color: rgba(0, 217, 255, 1); border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 600;">
+                                    <span id="8:78" style="white-space: nowrap;">Shop Now</span>
+                                    <iconify-icon id="8:79" style="line-height: 1.5; font-size: 1rem;"
+                                        icon="lucide:arrow-right"></iconify-icon>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:80"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_30px_rgba(0,217,255,0.25)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 4; grid-column-end: span 4; grid-row-start: span 3; grid-row-end: span 3; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 24px rgba(0, 217, 255, 0.15); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:81" style="position: relative; height: 100%;">
+                            <img id="8:82"
+                                style="filter: brightness(75%) contrast(90%); width: 100%; height: 66.6667%; object-fit: cover;"
+                                alt="Premium t-shirt with animated geometric glitch patterns, AI-generated design, modern streetwear, dark luxury aesthetic"
+                                src="https://static.paraflowcontent.com/public/resource/image/6df1cba4-d3ba-4539-a7b1-3c34d8ce6ee9.jpeg">
+                            <div id="8:83"
+                                style="display: flex; flex-direction: column; justify-content: center; height: 33.3333%; padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem;">
+                                <h3 id="8:84"
+                                    style="margin-bottom: 0.5rem; line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                    Glitch Series</h3>
+                                <p id="8:85"
+                                    style="margin-bottom: 0.75rem; line-height: 1.5; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1rem;">
+                                    Animated pattern previews</p>
+                                <button id="8:86" class="group-hover:opacity-100"
+                                    style="opacity: 0%; display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; color: rgba(0, 217, 255, 1); font-weight: 600;">
+                                    <span id="8:87" style="line-height: 1.42857; font-size: 0.875rem;">Explore</span>
+                                    <iconify-icon id="8:88" style="line-height: 1.42857; font-size: 0.875rem;"
+                                        icon="lucide:arrow-right"></iconify-icon>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:89"
+                        class="pf-d6926309-glassmorphism-metallic group hover:border-[#C0C0C0]/30 hover:shadow-[0_0_25px_rgba(192,192,192,0.15)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 4; grid-column-end: span 4; grid-row-start: span 3; grid-row-end: span 3; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(192, 192, 192, 0.1); border-top-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:90" style="position: relative; height: 100%;">
+                            <img id="8:91"
+                                style="filter: brightness(50%) contrast(95%); width: 100%; height: 66.6667%; object-fit: cover;"
+                                alt="Minimalist premium hoodie in obsidian black, clean design, luxury streetwear, matte finish, sophisticated aesthetic"
+                                src="https://static.paraflowcontent.com/public/resource/image/6d61efb9-c0d5-494b-97cf-fa6eb63c06a8.jpeg">
+                            <div id="8:92"
+                                style="display: flex; flex-direction: column; justify-content: center; height: 33.3333%; padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem;">
+                                <h3 id="8:93"
+                                    style="margin-bottom: 0.5rem; line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                    Obsidian Essentials</h3>
+                                <p id="8:94"
+                                    style="margin-bottom: 0.75rem; line-height: 1.5; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1rem;">
+                                    Minimalist luxury</p>
+                                <button id="8:95" class="group-hover:opacity-100"
+                                    style="opacity: 0%; display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; color: rgba(192, 192, 192, 1); font-weight: 600;">
+                                    <span id="8:96" style="line-height: 1.42857; font-size: 0.875rem;">Discover</span>
+                                    <iconify-icon id="8:97" style="line-height: 1.42857; font-size: 0.875rem;"
+                                        icon="lucide:arrow-right"></iconify-icon>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:98" class="pf-d6926309-glassmorphism-accent"
+                        style="text-align: center; display: flex; flex-direction: column; grid-column-start: span 4; grid-column-end: span 4; grid-row-start: span 2; grid-row-end: span 2; justify-content: center; align-items: center; padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 217, 255, 0.15); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                        <div id="8:99"
+                            style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; margin-bottom: 1rem;">
+                            <iconify-icon id="8:100"
+                                style="line-height: 1.2; color: rgba(0, 217, 255, 1); font-size: 1.875rem;"
+                                icon="lucide:timer"></iconify-icon>
+                        </div>
+                        <h4 id="8:101"
+                            style="margin-bottom: 0.5rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                            Limited Edition</h4>
+                        <p id="8:102"
+                            style="margin-bottom: 0.25rem; line-height: 1.33333; color: rgba(192, 192, 192, 1); font-size: 1.5rem; font-weight: 700;">
+                            47</p>
+                        <p id="8:103"
+                            style="line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                            pieces remaining</p>
+                    </div>
+
+                    <div id="8:104" class="pf-d6926309-glassmorphism-primary"
+                        style="text-align: center; display: flex; flex-direction: column; grid-column-start: span 4; grid-column-end: span 4; grid-row-start: span 2; grid-row-end: span 2; justify-content: center; align-items: center; padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 255, 255, 0.15); border-top-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-right-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-left-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                        <div id="8:105"
+                            style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; margin-bottom: 1rem;">
+                            <iconify-icon id="8:106"
+                                style="line-height: 1.2; color: rgba(0, 255, 255, 1); font-size: 1.875rem;"
+                                icon="lucide:sparkles"></iconify-icon>
+                        </div>
+                        <h4 id="8:107"
+                            style="margin-bottom: 0.5rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                            AI-Powered</h4>
+                        <p id="8:108"
+                            style="line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                            Unique designs generated for you</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="8:109" class="pf-d6926309-glassmorphism-secondary"
+            style="width: 100%; padding-top: 5rem; padding-right: 2rem; padding-bottom: 5rem; padding-left: 2rem;">
+            <div id="8:110" style="max-width: 80rem; margin-right: auto; margin-left: auto;">
+                <div id="8:111" class="responsive-cols-2"
+                    style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; row-gap: 4rem; column-gap: 4rem;">
+
+                    <div id="8:112">
+                        <div id="8:113" class="pf-d6926309-glassmorphism-primary"
+                            style="overflow-x: hidden; overflow-y: hidden; margin-top: 0; margin-bottom: 1.5rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 30px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                            <img id="8:114"
+                                style="filter: brightness(90%) contrast(90%); width: 100%; height: 20rem; object-fit: cover;"
+                                alt="AI design studio interface with glassmorphism cards, pattern generation controls, real-time preview, cyber luxury UI design"
+                                src="https://static.paraflowcontent.com/public/resource/image/ce6c8347-8b15-4032-b14e-f18b10d9343c.jpeg">
+                        </div>
+
+                        <div id="8:115"
+                            style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1rem; column-gap: 1rem;">
+                            <div id="8:116" class="pf-d6926309-glassmorphism-secondary"
+                                style="text-align: center; padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <div id="8:117"
+                                    style="display: flex; justify-content: center; align-items: center; width: 2rem; height: 2rem; margin-right: auto; margin-bottom: 0.5rem; margin-left: auto;">
+                                    <iconify-icon id="8:118"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:palette"></iconify-icon>
+                                </div>
+                                <p id="8:119"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                    Pattern Gen</p>
+                            </div>
+                            <div id="8:120" class="pf-d6926309-glassmorphism-secondary"
+                                style="text-align: center; padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <div id="8:121"
+                                    style="display: flex; justify-content: center; align-items: center; width: 2rem; height: 2rem; margin-right: auto; margin-bottom: 0.5rem; margin-left: auto;">
+                                    <iconify-icon id="8:122"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:layers"></iconify-icon>
+                                </div>
+                                <p id="8:123"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                    Style Mix</p>
+                            </div>
+                            <div id="8:124" class="pf-d6926309-glassmorphism-secondary"
+                                style="text-align: center; padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <div id="8:125"
+                                    style="display: flex; justify-content: center; align-items: center; width: 2rem; height: 2rem; margin-right: auto; margin-bottom: 0.5rem; margin-left: auto;">
+                                    <iconify-icon id="8:126"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:shuffle"></iconify-icon>
+                                </div>
+                                <p id="8:127"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                    Randomize</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:128">
+
+                        <div id="8:129" style="margin-top: 0; margin-bottom: 2rem;">
+                            <h2 id="8:130"
+                                style="letter-spacing: -0.025em; margin-bottom: 0.5rem; line-height: 1; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 3rem; font-weight: 700;">
+                                Co-Create with AI</h2>
+                            <h3 id="8:131"
+                                style="font-family: Arial; margin-bottom: 1.5rem; line-height: 1.2; color: rgba(192, 192, 192, 1); font-size: 1.875rem; font-weight: 700;">
+                                الإبداع مع الذكاء الاصطناعي</h3>
+                            <p id="8:132"
+                                style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;">
+                                Transform your creative vision into reality with our advanced AI design studio. Generate
+                                unique patterns, customize every detail, and own exclusive streetwear that's truly
+                                yours.</p>
+                        </div>
+
+                        <div id="8:133" style="margin-top: 0; margin-bottom: 2rem;">
+                            <div id="8:134"
+                                style="display: flex; align-items: flex-start; row-gap: 1rem; column-gap: 1rem; margin-top: 0; margin-bottom: 1.5rem;">
+                                <div id="8:135" class="pf-d6926309-glassmorphism-primary"
+                                    style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 16px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                    <iconify-icon id="8:136"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:sparkles"></iconify-icon>
+                                </div>
+                                <div id="8:137">
+                                    <h4 id="8:138"
+                                        style="margin-bottom: 0.5rem; line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                        Unique AI-Generated Patterns</h4>
+                                    <p id="8:139" style="color: color-mix( in oklab , #fff 70% , transparent );">Every
+                                        design is one-of-a-kind, created by our advanced AI algorithms specifically for
+                                        you.</p>
+                                </div>
+                            </div>
+                            <div id="8:140"
+                                style="display: flex; align-items: flex-start; row-gap: 1rem; column-gap: 1rem; margin-top: 0; margin-bottom: 1.5rem;">
+                                <div id="8:141" class="pf-d6926309-glassmorphism-primary"
+                                    style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 16px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                    <iconify-icon id="8:142"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:shield-check"></iconify-icon>
+                                </div>
+                                <div id="8:143">
+                                    <h4 id="8:144"
+                                        style="margin-bottom: 0.5rem; line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                        Premium Quality Guarantee</h4>
+                                    <p id="8:145" style="color: color-mix( in oklab , #fff 70% , transparent );">Luxury
+                                        materials and expert craftsmanship ensure your AI-designed pieces meet the
+                                        highest standards.</p>
+                                </div>
+                            </div>
+                            <div id="8:146"
+                                style="display: flex; align-items: flex-start; row-gap: 1rem; column-gap: 1rem;">
+                                <div id="8:147" class="pf-d6926309-glassmorphism-primary"
+                                    style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 16px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                    <iconify-icon id="8:148"
+                                        style="line-height: 1.4; color: rgba(0, 217, 255, 1); font-size: 1.25rem;"
+                                        icon="lucide:crown"></iconify-icon>
+                                </div>
+                                <div id="8:149">
+                                    <h4 id="8:150"
+                                        style="margin-bottom: 0.5rem; line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                        Exclusive Ownership</h4>
+                                    <p id="8:151" style="color: color-mix( in oklab , #fff 70% , transparent );">Own the
+                                        rights to your design. No one else will ever have the same piece.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button id="8:152" class="hover:bg-[#00FFFF] hover:shadow-[0_0_40px_rgba(0,217,255,0.5)]"
+                            style="background-color: rgba(0, 217, 255, 1); display: flex; align-items: center; row-gap: 0.75rem; column-gap: 0.75rem; padding-top: 1rem; padding-right: 2rem; padding-bottom: 1rem; padding-left: 2rem; color: rgba(5, 5, 5, 1); border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 700;">
+                            <iconify-icon id="8:153" style="line-height: 1.4; font-size: 1.25rem;"
+                                icon="lucide:play"></iconify-icon>
+                            <span id="8:154"
+                                style="white-space: nowrap; line-height: 1.55556; font-size: 1.125rem;">Start Your
+                                Design</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="8:155"
+            style="width: 100%; padding-top: 5rem; padding-right: 2rem; padding-bottom: 5rem; padding-left: 2rem;">
+            <div id="8:156" style="max-width: 80rem; margin-right: auto; margin-left: auto;">
+                <div id="8:157" style="text-align: center; margin-bottom: 3rem;">
+                    <h2 id="8:158"
+                        style="letter-spacing: -0.025em; margin-bottom: 1rem; line-height: 1; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 3rem; font-weight: 700;">
+                        Product Gallery</h2>
+                    <p id="8:159"
+                        style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;">
+                        Explore our AI-crafted streetwear collection</p>
+                </div>
+                <div id="8:160" class="responsive-grid"
+                    style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 1.5rem; column-gap: 1.5rem;">
+
+                    <div id="8:161"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_30px_rgba(0,217,255,0.25)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 6; grid-column-end: span 6; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 24px rgba(0, 217, 255, 0.15); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:162" style="position: relative;">
+                            <img id="8:163" class="group-hover:scale-105"
+                                style="filter: brightness(90%) contrast(90%); width: 100%; height: 20rem; object-fit: cover;"
+                                alt="Premium oversized hoodie with detailed glitch art texture, 3D rendered, electric blue accents, luxury streetwear, rotating product view"
+                                src="https://static.paraflowcontent.com/public/resource/image/dc0ffac5-f1cb-4dd6-b714-72bb7592310d.jpeg">
+                            <div id="8:164" style="position: absolute; top: 1rem; right: 1rem;">
+                                <div id="8:165" class="pf-d6926309-glassmorphism-accent"
+                                    style="padding-top: 0.25rem; padding-right: 0.75rem; padding-bottom: 0.25rem; padding-left: 0.75rem; border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                    <span id="8:166"
+                                        style="line-height: 1.42857; color: rgba(0, 217, 255, 1); font-size: 0.875rem; font-weight: 600;">Limited</span>
+                                </div>
+                            </div>
+                            <div id="8:167" class="pf-d6926309-glassmorphism-primary group-hover:opacity-100"
+                                style="opacity: 0%; display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                                <button id="8:168"
+                                    class="hover:border-[#00D9FF]/50 hover:shadow-[0_0_24px_rgba(0,217,255,0.3)]"
+                                    style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; padding-top: 0.75rem; padding-right: 1.5rem; padding-bottom: 0.75rem; padding-left: 1.5rem; color: rgba(0, 217, 255, 1); border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 600;">
+                                    <span id="8:169" style="white-space: nowrap;">Customize This Design</span>
+                                    <iconify-icon id="8:170" style="line-height: 1.5; font-size: 1rem;"
+                                        icon="lucide:edit-3"></iconify-icon>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="8:171"
+                            style="padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem;">
+                            <div id="8:172"
+                                style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                                <h3 id="8:173"
+                                    style="line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                    Cyber Glitch Hoodie</h3>
+                                <span id="8:174" style="color: rgba(192, 192, 192, 1); font-weight: 700;">$299</span>
+                            </div>
+                            <p id="8:175"
+                                style="font-family: Arial; line-height: 1.5; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1rem;">
+                                هودي سايبر جليتش</p>
+                        </div>
+                    </div>
+
+                    <div id="8:176"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_30px_rgba(0,217,255,0.25)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 6; grid-column-end: span 6; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 24px rgba(0, 217, 255, 0.15); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:177" style="position: relative;">
+                            <img id="8:178" class="group-hover:scale-105"
+                                style="filter: brightness(90%) contrast(90%); width: 100%; height: 20rem; object-fit: cover;"
+                                alt="AI-generated geometric pattern t-shirt, premium cotton, electric blue and silver accents, modern streetwear design, detailed texture"
+                                src="https://static.paraflowcontent.com/public/resource/image/450cb764-e30d-41a4-8504-398d8926e00c.jpeg">
+                            <div id="8:179" style="position: absolute; top: 1rem; right: 1rem;">
+                                <div id="8:180" class="pf-d6926309-glassmorphism-metallic"
+                                    style="padding-top: 0.25rem; padding-right: 0.75rem; padding-bottom: 0.25rem; padding-left: 0.75rem; border-top-color: color-mix( in oklab , #C0C0C0 30% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 30% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 30% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                    <span id="8:181"
+                                        style="line-height: 1.42857; color: rgba(192, 192, 192, 1); font-size: 0.875rem; font-weight: 600;">New</span>
+                                </div>
+                            </div>
+                            <div id="8:182" class="pf-d6926309-glassmorphism-primary group-hover:opacity-100"
+                                style="opacity: 0%; display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                                <button id="8:183"
+                                    class="hover:border-[#00D9FF]/50 hover:shadow-[0_0_24px_rgba(0,217,255,0.3)]"
+                                    style="display: flex; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; padding-top: 0.75rem; padding-right: 1.5rem; padding-bottom: 0.75rem; padding-left: 1.5rem; color: rgba(0, 217, 255, 1); border-top-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 30% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 600;">
+                                    <span id="8:184" style="white-space: nowrap;">Customize This Design</span>
+                                    <iconify-icon id="8:185" style="line-height: 1.5; font-size: 1rem;"
+                                        icon="lucide:edit-3"></iconify-icon>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="8:186"
+                            style="padding-top: 1.5rem; padding-right: 1.5rem; padding-bottom: 1.5rem; padding-left: 1.5rem;">
+                            <div id="8:187"
+                                style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem;">
+                                <h3 id="8:188"
+                                    style="line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">
+                                    Neural Pattern Tee</h3>
+                                <span id="8:189" style="color: rgba(192, 192, 192, 1); font-weight: 700;">$149</span>
+                            </div>
+                            <p id="8:190"
+                                style="font-family: Arial; line-height: 1.5; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1rem;">
+                                تي شيرت نيورال باترن</p>
+                        </div>
+                    </div>
+
+                    <div id="8:191"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_25px_rgba(0,217,255,0.2)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 4; grid-column-end: span 4; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 217, 255, 0.12); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:192" style="position: relative;">
+                            <img id="8:193" class="group-hover:scale-105"
+                                style="filter: brightness(75%) contrast(90%); width: 100%; height: 12rem; object-fit: cover;"
+                                alt="Minimalist hoodie with subtle AI-generated texture details, premium materials, obsidian black, luxury streetwear aesthetic"
+                                src="https://static.paraflowcontent.com/public/resource/image/75580215-f735-4673-9e44-d3ea467d9a57.jpeg">
+                            <div id="8:194" class="pf-d6926309-glassmorphism-secondary group-hover:opacity-100"
+                                style="opacity: 0%; display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                                <button id="8:195"
+                                    style="line-height: 1.42857; color: rgba(0, 217, 255, 1); font-size: 0.875rem; font-weight: 600;">Customize</button>
+                            </div>
+                        </div>
+                        <div id="8:196"
+                            style="padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem;">
+                            <h3 id="8:197"
+                                style="margin-bottom: 0.25rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                                Obsidian Minimal</h3>
+                            <p id="8:198"
+                                style="margin-bottom: 0.5rem; line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                $199</p>
+                            <p id="8:199"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                أوبسيديان مينيمال</p>
+                        </div>
+                    </div>
+                    <div id="8:200"
+                        class="pf-d6926309-glassmorphism-primary group hover:border-[#00D9FF]/40 hover:shadow-[0_0_25px_rgba(0,217,255,0.2)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 4; grid-column-end: span 4; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 217, 255, 0.12); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:201" style="position: relative;">
+                            <img id="8:202" class="group-hover:scale-105"
+                                style="filter: brightness(75%) contrast(90%); width: 100%; height: 12rem; object-fit: cover;"
+                                alt="T-shirt with electric blue geometric AI pattern, futuristic design, premium cotton, streetwear fashion, detailed close-up texture"
+                                src="https://static.paraflowcontent.com/public/resource/image/ede91ed9-2d28-4f70-ad6c-39ce33a07c8c.jpeg">
+                            <div id="8:203" class="pf-d6926309-glassmorphism-secondary group-hover:opacity-100"
+                                style="opacity: 0%; display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                                <button id="8:204"
+                                    style="line-height: 1.42857; color: rgba(0, 217, 255, 1); font-size: 0.875rem; font-weight: 600;">Customize</button>
+                            </div>
+                        </div>
+                        <div id="8:205"
+                            style="padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem;">
+                            <h3 id="8:206"
+                                style="margin-bottom: 0.25rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                                Electric Geometry</h3>
+                            <p id="8:207"
+                                style="margin-bottom: 0.5rem; line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                $129</p>
+                            <p id="8:208"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                إلكتريك جيومتري</p>
+                        </div>
+                    </div>
+                    <div id="8:209"
+                        class="pf-d6926309-glassmorphism-metallic group hover:border-[#C0C0C0]/30 hover:shadow-[0_0_20px_rgba(192,192,192,0.15)]"
+                        style="overflow-x: hidden; overflow-y: hidden; grid-column-start: span 4; grid-column-end: span 4; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 16px rgba(192, 192, 192, 0.1); border-top-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:210" style="position: relative;">
+                            <img id="8:211" class="group-hover:scale-105"
+                                style="filter: brightness(50%) contrast(95%); width: 100%; height: 12rem; object-fit: cover;"
+                                alt="Close-up texture detail of premium fabric with AI-generated pattern, material showcase, luxury finish, matte silver accents"
+                                src="https://static.paraflowcontent.com/public/resource/image/d22aafb2-bdc1-4f03-ad56-86f44816a79b.jpeg">
+                            <div id="8:212" class="pf-d6926309-glassmorphism-secondary group-hover:opacity-100"
+                                style="opacity: 0%; display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                                <button id="8:213"
+                                    style="line-height: 1.42857; color: rgba(192, 192, 192, 1); font-size: 0.875rem; font-weight: 600;">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <div id="8:214"
+                            style="padding-top: 1rem; padding-right: 1rem; padding-bottom: 1rem; padding-left: 1rem;">
+                            <h3 id="8:215"
+                                style="margin-bottom: 0.25rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                                Premium Textures</h3>
+                            <p id="8:216"
+                                style="margin-bottom: 0.5rem; line-height: 1.42857; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 0.875rem;">
+                                Material Info</p>
+                            <p id="8:217"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                الخامات المميزة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="8:218"
+            style="overflow-x: hidden; overflow-y: hidden; position: relative; width: 100%; padding-top: 5rem; padding-bottom: 5rem;">
+
+            <div id="8:219"
+                style="background-image: url(https://static.paraflowcontent.com/public/resource/image/c617b3ed-7f5c-4531-ae29-496233d90c4a.jpeg); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                <div id="8:220"
+                    style="background-image: linear-gradient( to right in oklab , color-mix( in oklab , #050505 90% , transparent ) 0% , color-mix( in oklab , #050505 70% , transparent ) 50% , color-mix( in oklab , #050505 90% , transparent ) 100% ); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                </div>
+                <div id="8:221"
+                    style="background-image: linear-gradient( to top in oklab , #050505 0% , transparent 50% , color-mix( in oklab , #050505 50% , transparent ) 100% ); position: absolute; top: 0; right: 0; bottom: 0; left: 0;">
+                </div>
+            </div>
+
+            <div id="8:222"
+                style="background-image: linear-gradient( to right in oklab , transparent 0% , color-mix( in oklab , #00D9FF 30% , transparent ) 50% , transparent 100% ); position: absolute; top: 0; left: 0; width: 100%; height: 0.5rem;">
+            </div>
+            <div id="8:223"
+                style="background-image: linear-gradient( to right in oklab , transparent 0% , color-mix( in oklab , #00D9FF 30% , transparent ) 50% , transparent 100% ); position: absolute; bottom: 0; left: 0; width: 100%; height: 0.5rem;">
+            </div>
+            <div id="8:224"
+                style="position: relative; max-width: 80rem; margin-right: auto; margin-left: auto; padding-right: 2rem; padding-left: 2rem; z-index: 10;">
+
+                <div id="8:225" style="text-align: center; margin-bottom: 4rem;">
+                    <h2 id="8:226"
+                        style="letter-spacing: -0.025em; margin-bottom: 1rem; line-height: 1; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 3.75rem; font-weight: 700;">
+                        Where AI Meets Luxury Streetwear</h2>
+                    <h3 id="8:227"
+                        style="font-family: Arial; margin-bottom: 2rem; line-height: 1.11111; color: rgba(192, 192, 192, 1); font-size: 2.25rem; font-weight: 700;">
+                        حيث يلتقي الذكاء الاصطناعي بالأزياء الفاخرة</h3>
+                    <p id="8:228"
+                        style="max-width: 56rem; margin-right: auto; margin-left: auto; line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;">
+                        Pioneering the future of fashion through the perfect fusion of artificial intelligence and
+                        premium craftsmanship, creating exclusive streetwear that transcends traditional boundaries.</p>
+                </div>
+
+                <div id="8:229" class="responsive-cols-3"
+                    style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 3rem; column-gap: 3rem;">
+
+                    <div id="8:230" class="pf-d6926309-glassmorphism-primary"
+                        style="padding-top: 2rem; padding-right: 2rem; padding-bottom: 2rem; padding-left: 2rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:231" class="pf-d6926309-glassmorphism-accent"
+                            style="display: flex; justify-content: center; align-items: center; width: 4rem; height: 4rem; margin-right: auto; margin-bottom: 1.5rem; margin-left: auto; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                            <iconify-icon id="8:232"
+                                style="line-height: 1.33333; color: rgba(0, 217, 255, 1); font-size: 1.5rem;"
+                                icon="lucide:cpu"></iconify-icon>
+                        </div>
+                        <h4 id="8:233"
+                            style="text-align: center; margin-bottom: 1rem; line-height: 1.33333; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.5rem; font-weight: 700;">
+                            AI Technology</h4>
+                        <p id="8:234"
+                            style="text-align: center; margin-bottom: 1rem; color: color-mix( in oklab , #fff 70% , transparent );">
+                            Our proprietary AI algorithms analyze millions of design patterns, cultural trends, and
+                            aesthetic preferences to generate truly unique streetwear concepts.</p>
+                        <div id="8:235" style="text-align: center;">
+                            <div id="8:236" class="pf-d6926309-glassmorphism-secondary"
+                                style="display: inline-block; padding-top: 0.5rem; padding-right: 1rem; padding-bottom: 0.5rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                <span id="8:237"
+                                    style="line-height: 1.42857; color: rgba(0, 217, 255, 1); font-size: 0.875rem; font-weight: 600;">Advanced
+                                    Neural Networks</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:238" class="pf-d6926309-glassmorphism-metallic"
+                        style="padding-top: 2rem; padding-right: 2rem; padding-bottom: 2rem; padding-left: 2rem; border-top-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:239" class="pf-d6926309-glassmorphism-secondary"
+                            style="display: flex; justify-content: center; align-items: center; width: 4rem; height: 4rem; margin-right: auto; margin-bottom: 1.5rem; margin-left: auto; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 16px rgba(192, 192, 192, 0.15); border-top-color: color-mix( in oklab , #C0C0C0 25% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 25% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 25% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                            <iconify-icon id="8:240"
+                                style="line-height: 1.33333; color: rgba(192, 192, 192, 1); font-size: 1.5rem;"
+                                icon="lucide:gem"></iconify-icon>
+                        </div>
+                        <h4 id="8:241"
+                            style="text-align: center; margin-bottom: 1rem; line-height: 1.33333; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.5rem; font-weight: 700;">
+                            Premium Craftsmanship</h4>
+                        <p id="8:242"
+                            style="text-align: center; margin-bottom: 1rem; color: color-mix( in oklab , #fff 70% , transparent );">
+                            Every AI-designed piece is brought to life using only the finest materials and expert
+                            craftsmanship, ensuring luxury quality that matches our innovative designs.</p>
+                        <div id="8:243" style="text-align: center;">
+                            <div id="8:244" class="pf-d6926309-glassmorphism-secondary"
+                                style="display: inline-block; padding-top: 0.5rem; padding-right: 1rem; padding-bottom: 0.5rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-right-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-bottom-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-left-color: color-mix( in oklab , #C0C0C0 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                <span id="8:245"
+                                    style="line-height: 1.42857; color: rgba(192, 192, 192, 1); font-size: 0.875rem; font-weight: 600;">Luxury
+                                    Materials</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="8:246" class="pf-d6926309-glassmorphism-primary"
+                        style="padding-top: 2rem; padding-right: 2rem; padding-bottom: 2rem; padding-left: 2rem; border-top-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-right-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-left-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <div id="8:247" class="pf-d6926309-glassmorphism-accent"
+                            style="display: flex; justify-content: center; align-items: center; width: 4rem; height: 4rem; margin-right: auto; margin-bottom: 1.5rem; margin-left: auto; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 20px rgba(0, 255, 255, 0.2); border-top-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-right-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-left-color: color-mix( in oklab , #00FFFF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                            <iconify-icon id="8:248"
+                                style="line-height: 1.33333; color: rgba(0, 255, 255, 1); font-size: 1.5rem;"
+                                icon="lucide:shield"></iconify-icon>
+                        </div>
+                        <h4 id="8:249"
+                            style="text-align: center; margin-bottom: 1rem; line-height: 1.33333; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.5rem; font-weight: 700;">
+                            Exclusivity Guarantee</h4>
+                        <p id="8:250"
+                            style="text-align: center; margin-bottom: 1rem; color: color-mix( in oklab , #fff 70% , transparent );">
+                            Join an exclusive community of fashion pioneers. Each design is limited edition, and your
+                            custom creations will never be reproduced for anyone else.</p>
+                        <div id="8:251" style="text-align: center;">
+                            <div id="8:252" class="pf-d6926309-glassmorphism-secondary"
+                                style="display: inline-block; padding-top: 0.5rem; padding-right: 1rem; padding-bottom: 0.5rem; padding-left: 1rem; border-top-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-right-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-left-color: color-mix( in oklab , #00FFFF 20% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                <span id="8:253"
+                                    style="line-height: 1.42857; color: rgba(0, 255, 255, 1); font-size: 0.875rem; font-weight: 600;">One-of-a-Kind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="8:254" style="text-align: center; margin-top: 4rem;">
+                    <div id="8:255" class="pf-d6926309-glassmorphism-primary"
+                        style="overflow-x: hidden; overflow-y: hidden; max-width: 56rem; margin-right: auto; margin-left: auto; box-shadow: 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 rgba(0, 0, 0, 0), 0 0 40px rgba(0, 217, 255, 0.2); border-top-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 25% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.75rem; border-top-right-radius: 0.75rem; border-bottom-right-radius: 0.75rem; border-bottom-left-radius: 0.75rem;">
+                        <img id="8:256"
+                            style="filter: brightness(90%) contrast(90%); width: 100%; height: 24rem; object-fit: cover;"
+                            alt="AI design generation process animation, real-time pattern creation, neural network visualization, cyber aesthetic interface"
+                            src="https://static.paraflowcontent.com/public/resource/image/ceb7f435-1953-424d-a080-46fa89da9ae7.jpeg">
+                        <div id="8:257"
+                            style="display: flex; position: absolute; top: 0; right: 0; bottom: 0; left: 0; justify-content: center; align-items: center;">
+                            <button id="8:258" class="hover:bg-[#00D9FF]/30 hover:shadow-[0_0_30px_rgba(0,217,255,0.4)]"
+                                style="background-color: color-mix( in oklab , #00D9FF 20% , transparent ); display: flex; justify-content: center; align-items: center; width: 5rem; height: 5rem; border-top-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 40% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 9999px; border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; border-bottom-left-radius: 9999px;">
+                                <iconify-icon id="8:259"
+                                    style="margin-left: 0.25rem; line-height: 1.2; color: rgba(0, 217, 255, 1); font-size: 1.875rem;"
+                                    icon="lucide:play"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="8:260"
+        style="background-color: rgba(5, 5, 5, 1); width: 100%; padding-top: 4rem; padding-bottom: 4rem; border-top-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-right-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-bottom-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-left-color: color-mix( in oklab , #00D9FF 20% , transparent ); border-top-style: solid; border-top-width: 1px;">
+        <div id="8:261"
+            style="max-width: 80rem; margin-right: auto; margin-left: auto; padding-right: 2rem; padding-left: 2rem;">
+            <div id="8:262" class="responsive-cols-4"
+                style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 3rem; column-gap: 3rem;">
+
+                <div id="8:263">
+                    <div id="8:264"
+                        style="display: flex; align-items: center; row-gap: 0.75rem; column-gap: 0.75rem; margin-top: 0; margin-bottom: 1.5rem;">
+                        <div id="8:265"
+                            style="display: flex; justify-content: center; align-items: center; width: 2.5rem; height: 2.5rem;">
+                            <iconify-icon id="8:266"
+                                style="line-height: 1.2; color: rgba(0, 217, 255, 1); font-size: 1.875rem;"
+                                icon="lucide:hexagon"></iconify-icon>
+                        </div>
+                        <div id="8:267" style="display: flex; flex-direction: column;">
+                            <span id="8:268"
+                                style="line-height: 1.4; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.25rem; font-weight: 700;">THREADX</span>
+                            <span id="8:269"
+                                style="font-family: Arial; line-height: 1.42857; color: rgba(192, 192, 192, 1); font-size: 0.875rem; font-weight: 400;">خيط
+                                اكس</span>
+                        </div>
+                    </div>
+                    <div id="8:270">
+                        <h4 id="8:271"
+                            style="margin-bottom: 0.75rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                            Our Mission</h4>
+                        <p id="8:272"
+                            style="margin-bottom: 1rem; color: color-mix( in oklab , #fff 70% , transparent );">
+                            Revolutionizing fashion through AI-powered design, creating exclusive luxury streetwear that
+                            celebrates individuality and innovation.</p>
+                        <p id="8:273"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                            ثورة في عالم الموضة من خلال التصميم المدعوم بالذكاء الاصطناعي</p>
+                    </div>
+                </div>
+
+                <div id="8:274">
+                    <h4 id="8:275"
+                        style="margin-bottom: 1.5rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                        Quick Links</h4>
+                    <div id="8:276">
+                        <div id="8:277"
+                            style="display: flex; flex-direction: column; row-gap: 0.25rem; column-gap: 0.25rem; margin-top: 0; margin-bottom: 1rem;">
+                            <a id="8:278" class="hover:text-[#00D9FF]"
+                                style="color: color-mix( in oklab , #fff 70% , transparent );" href="#">Shop
+                                Collections</a>
+                            <span id="8:279"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">تسوق
+                                المجموعات</span>
+                        </div>
+                        <div id="8:280"
+                            style="display: flex; flex-direction: column; row-gap: 0.25rem; column-gap: 0.25rem; margin-top: 0; margin-bottom: 1rem;">
+                            <a id="8:281" class="hover:text-[#00D9FF]"
+                                style="color: color-mix( in oklab , #fff 70% , transparent );" href="#">Design
+                                Studio</a>
+                            <span id="8:282"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">استوديو
+                                التصميم</span>
+                        </div>
+                        <div id="8:283"
+                            style="display: flex; flex-direction: column; row-gap: 0.25rem; column-gap: 0.25rem; margin-top: 0; margin-bottom: 1rem;">
+                            <a id="8:284" class="hover:text-[#00D9FF]"
+                                style="color: color-mix( in oklab , #fff 70% , transparent );" href="#">About Us</a>
+                            <span id="8:285"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">حولنا</span>
+                        </div>
+                        <div id="8:286"
+                            style="display: flex; flex-direction: column; row-gap: 0.25rem; column-gap: 0.25rem;">
+                            <a id="8:287" class="hover:text-[#00D9FF]"
+                                style="color: color-mix( in oklab , #fff 70% , transparent );" href="#">FAQ</a>
+                            <span id="8:288"
+                                style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">الأسئلة
+                                الشائعة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="8:289">
+                    <h4 id="8:290"
+                        style="margin-bottom: 1.5rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                        Connect With Us</h4>
+                    <div id="8:291">
+                        <div id="8:292"
+                            style="display: flex; align-items: center; row-gap: 1rem; column-gap: 1rem; margin-top: 0; margin-bottom: 1rem;">
+                            <div id="8:293" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                                style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <iconify-icon id="8:294" class="hover:text-[#00D9FF]"
+                                    style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;"
+                                    icon="simple-icons:instagram"></iconify-icon>
+                            </div>
+                            <div id="8:295">
+                                <p id="8:296" style="color: color-mix( in oklab , #fff 70% , transparent );">Instagram
+                                </p>
+                                <p id="8:297"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                    @threadx_official</p>
+                            </div>
+                        </div>
+                        <div id="8:298"
+                            style="display: flex; align-items: center; row-gap: 1rem; column-gap: 1rem; margin-top: 0; margin-bottom: 1rem;">
+                            <div id="8:299" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                                style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <iconify-icon id="8:300" class="hover:text-[#00D9FF]"
+                                    style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;"
+                                    icon="simple-icons:tiktok"></iconify-icon>
+                            </div>
+                            <div id="8:301">
+                                <p id="8:302" style="color: color-mix( in oklab , #fff 70% , transparent );">TikTok</p>
+                                <p id="8:303"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                    @threadx</p>
+                            </div>
+                        </div>
+                        <div id="8:304" style="display: flex; align-items: center; row-gap: 1rem; column-gap: 1rem;">
+                            <div id="8:305" class="hover:border-[#00D9FF]/30 pf-d6926309-glassmorphism-secondary"
+                                style="display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;">
+                                <iconify-icon id="8:306" class="hover:text-[#00D9FF]"
+                                    style="line-height: 1.4; color: color-mix( in oklab , #fff 70% , transparent ); font-size: 1.25rem;"
+                                    icon="simple-icons:x"></iconify-icon>
+                            </div>
+                            <div id="8:307">
+                                <p id="8:308" style="color: color-mix( in oklab , #fff 70% , transparent );">X (Twitter)
+                                </p>
+                                <p id="8:309"
+                                    style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                                    @threadx_ai</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="8:310">
+                    <h4 id="8:311"
+                        style="margin-bottom: 1.5rem; line-height: 1.55556; color: color-mix( in oklab , #fff 95% , transparent ); font-size: 1.125rem; font-weight: 700;">
+                        Stay Updated</h4>
+                    <div id="8:312">
+                        <p id="8:313"
+                            style="margin-top: 0; margin-bottom: 1rem; color: color-mix( in oklab , #fff 70% , transparent );">
+                            Get notified about new collections and AI design features.</p>
+                        <p id="8:314"
+                            style="font-family: Arial; margin-top: 0; margin-bottom: 1rem; line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                            احصل على آخر التحديثات</p>
+                        <div id="8:315">
+                            <div id="8:316" style="position: relative; margin-top: 0; margin-bottom: 0.75rem;">
+                                <input id="8:317"
+                                    class="focus:border-[#00D9FF]/40 focus:shadow-[0_0_16px_rgba(0,217,255,0.2)] pf-d6926309-glassmorphism-secondary"
+                                    style="background-color: transparent; width: 100%; padding-top: 0.75rem; padding-right: 1rem; padding-bottom: 0.75rem; padding-left: 1rem; color: color-mix( in oklab , #fff 90% , transparent ); border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-right-style: solid; border-bottom-style: solid; border-left-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem;"
+                                    type="email" placeholder="Enter your email">
+                            </div>
+                            <button id="8:318" class="hover:bg-[#00FFFF] hover:shadow-[0_0_24px_rgba(0,217,255,0.4)]"
+                                style="background-color: rgba(0, 217, 255, 1); display: flex; justify-content: center; align-items: center; row-gap: 0.5rem; column-gap: 0.5rem; width: 100%; padding-top: 0.75rem; padding-right: 1.5rem; padding-bottom: 0.75rem; padding-left: 1.5rem; color: rgba(5, 5, 5, 1); border-top-left-radius: 0.5rem; border-top-right-radius: 0.5rem; border-bottom-right-radius: 0.5rem; border-bottom-left-radius: 0.5rem; font-weight: 700;">
+                                <span id="8:319" style="white-space: nowrap;">Subscribe</span>
+                                <iconify-icon id="8:320" style="line-height: 1.5; font-size: 1rem;"
+                                    icon="lucide:arrow-right"></iconify-icon>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="8:321"
+                style="margin-top: 3rem; padding-top: 2rem; border-top-color: color-mix( in oklab , #fff 10% , transparent ); border-right-color: color-mix( in oklab , #fff 10% , transparent ); border-bottom-color: color-mix( in oklab , #fff 10% , transparent ); border-left-color: color-mix( in oklab , #fff 10% , transparent ); border-top-style: solid; border-top-width: 1px;">
+                <div id="8:322" style="display: flex; justify-content: space-between; align-items: center;">
+                    <div id="8:323" style="display: flex; align-items: center; row-gap: 2rem; column-gap: 2rem;">
+                        <p id="8:324"
+                            style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;">
+                            © 2024 THREADX. All rights reserved.</p>
+                        <p id="8:325"
+                            style="font-family: Arial; line-height: 1.42857; color: color-mix( in oklab , #fff 30% , transparent ); font-size: 0.875rem;">
+                            © ٢٠٢٤ خيط اكس. جميع الحقوق محفوظة.</p>
+                    </div>
+                    <div id="8:326" style="display: flex; align-items: center; row-gap: 1.5rem; column-gap: 1.5rem;">
+                        <a id="8:327" class="hover:text-[#C0C0C0]"
+                            style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;"
+                            href="#">Terms of Service</a>
+                        <a id="8:328" class="hover:text-[#C0C0C0]"
+                            style="line-height: 1.42857; color: color-mix( in oklab , #fff 50% , transparent ); font-size: 0.875rem;"
+                            href="#">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
